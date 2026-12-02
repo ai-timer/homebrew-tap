@@ -1,34 +1,39 @@
 class Sker < Formula
   desc "Sker CLI: offline-first architectural rule engine and agent gate"
   homepage "https://github.com/ai-timer/sker"
-  version "0.1.1-preview"
+  version "0.2.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ai-timer/sker/releases/download/v0.1.1-preview/sker-aarch64-apple-darwin.tar.xz"
-      sha256 "4131f0542a9942d9f1ea02461f70f1b9c58bdaea012dcc31902f58d9594266fa"
+      url "https://github.com/ai-timer/sker/releases/download/v0.2.0/sker-aarch64-apple-darwin.tar.xz"
+      sha256 "60660ea086eb148c63bd7929896d503a8ce1c94fd206debeef7821e68820b0be"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ai-timer/sker/releases/download/v0.1.1-preview/sker-x86_64-apple-darwin.tar.xz"
-      sha256 "c12bd9a316fe92dc099017bb47f94eb77f9b06937b6f12154b9ed09f1b217857"
+      url "https://github.com/ai-timer/sker/releases/download/v0.2.0/sker-x86_64-apple-darwin.tar.xz"
+      sha256 "acd8120b1b49d3d4793dc46f4ca200d9e00bc6365dd6b42fe46b00aa91420c0b"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/ai-timer/sker/releases/download/v0.1.1-preview/sker-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "a9ef8722914ac964e122cb0e6fc46338af90d7bd1502b14a9867dd5d99dcd57f"
+      url "https://github.com/ai-timer/sker/releases/download/v0.2.0/sker-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "c4e2a96702dffdb7dfce9198c310a19915e14529a115193f11029e5c6b909a98"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ai-timer/sker/releases/download/v0.1.1-preview/sker-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "12e5090319f445f908fd0a6ad507c15df5950f8637f36b0d5cbd1a6bed6c48e9"
+      url "https://github.com/ai-timer/sker/releases/download/v0.2.0/sker-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "17ae74da1ac2441abe365eff427d476941e5ed383e84c7b0a6d75dd32d47fde3"
     end
   end
   license "Apache-2.0"
 
   BINARY_ALIASES = {
-    "aarch64-apple-darwin":      {},
-    "aarch64-unknown-linux-gnu": {},
-    "x86_64-apple-darwin":       {},
-    "x86_64-unknown-linux-gnu":  {},
+    "aarch64-apple-darwin":               {},
+    "aarch64-unknown-linux-gnu":          {},
+    "aarch64-unknown-linux-musl-dynamic": {},
+    "aarch64-unknown-linux-musl-static":  {},
+    "x86_64-apple-darwin":                {},
+    "x86_64-pc-windows-gnu":              {},
+    "x86_64-unknown-linux-gnu":           {},
+    "x86_64-unknown-linux-musl-dynamic":  {},
+    "x86_64-unknown-linux-musl-static":   {},
   }.freeze
 
   def target_triple
