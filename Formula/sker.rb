@@ -1,25 +1,25 @@
 class Sker < Formula
   desc "Sker CLI: offline-first architectural rule engine and agent gate"
   homepage "https://github.com/ai-timer/sker"
-  version "0.2.1"
+  version "0.3.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ai-timer/sker/releases/download/v0.2.1/sker-aarch64-apple-darwin.tar.xz"
-      sha256 "e0b4044bd54918ce254ebfe6e518dbeebeabbd9353b40d85ba3e24d175843547"
+      url "https://github.com/ai-timer/sker/releases/download/v0.3.0/sker-aarch64-apple-darwin.tar.xz"
+      sha256 "6b65447b47ffe39c8958df0da344a32fe1a98597460bf1a761c281cce2e806ef"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ai-timer/sker/releases/download/v0.2.1/sker-x86_64-apple-darwin.tar.xz"
-      sha256 "1a266a95e20b353477d30b9581e1e01d50c9db47fc8b9e4ecdb528150d4d0454"
+      url "https://github.com/ai-timer/sker/releases/download/v0.3.0/sker-x86_64-apple-darwin.tar.xz"
+      sha256 "2301505f5f4d17a08451111ed2102d47b0b86649869041c6cba7a033cacfb64a"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/ai-timer/sker/releases/download/v0.2.1/sker-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "384a07389f5f031baa878c08c22be1bc50ad4a415c1437b6704ff93f62bceebd"
+      url "https://github.com/ai-timer/sker/releases/download/v0.3.0/sker-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "e67f5ce9ea84a086efd27ab12d43b9581e4ca77f241476dcd2cdfd1d8301a7d6"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ai-timer/sker/releases/download/v0.2.1/sker-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "d5230e0be72fdfd1c5e8989337fed0217214cedef2301f74cd919b6c13aa70bd"
+      url "https://github.com/ai-timer/sker/releases/download/v0.3.0/sker-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "10350fffab8cee80ca2922b2cb895a22ee3b6258bb8c4cca1f0286a7248f3a17"
     end
   end
   license "Apache-2.0"
